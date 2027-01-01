@@ -392,5 +392,6 @@ $("gps").onclick=()=>navigator.geolocation?navigator.geolocation.getCurrentPosit
 try{const v=JSON.parse(localStorage.getItem("vpc2"));if(v&&v.length==4)v[3]=="NSE, Mumbai"?applyLoc(...NSE):applyLoc(v[0],v[1],v[2],v[3])}catch(e){}
 tick();setInterval(tick,1000);
 </script>
+<footer style="text-align:center;padding:12px;font-size:13px"><a href="/privacy.html" style="color:var(--mut)">Privacy Policy</a></footer>
 </body>
 </html>
